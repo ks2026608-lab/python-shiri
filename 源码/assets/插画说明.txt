@@ -1,0 +1,10 @@
+拾日 · 界面插画
+
+文件为 assets/lake.png，使用内置图像生成工具制作。登录页使用竖幅构图，
+概览横幅在程序运行时按窗口尺寸裁切同一张插画。标题和数字均由 Tkinter 绘制。
+
+生成时使用的完整提示词
+
+Use case: illustration-story
+Asset type: full-bleed portrait illustration, aspect ratio 4:5, for a personal organizer login panel.
+Modern Chinese landscape poster, a small ivory sailboat on a serene turquoise lake, layered misty blue-green mountain silhouettes receding into the distance, warm round apricot sun on the right, a few tiny birds, long golden light reflections, dark pine trees framing the lower left shore. Exquisite understated gouache and screenprint, subtle paper grain, bold simplified shapes. Deep jade, sea glass, cream and apricot. Leave the top 30 percent open pale mint sky for UI copy to be added later. No text, no lettering, no border, no logo, no UI.
